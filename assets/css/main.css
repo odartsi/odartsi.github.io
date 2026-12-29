@@ -2362,7 +2362,7 @@ a.icon-link img {
 	@media screen and (max-width: 480px) {
 
 		#header .icon img {
-			height: clamp(4.5rem, 20vh, 12rem);
+			height: clamp(4rem, 14vh, 7.5rem);
 		}
 
 		#header nav ul li a {
